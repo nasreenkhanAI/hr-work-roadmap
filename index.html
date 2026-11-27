@@ -3,17 +3,39 @@ layout: default
 title: HR Work Map with AI
 ---
 <h1>HR Work Map with AI</h1>
-<p class="lead">Which HR jobs can AI take on (ChatGPT, Claude, Gemini, Copilot), and which should stay human? Let's figure it out, one task at a time. Think Iron Man and JARVIS: Tony still builds the suit.</p>
-<h2>How it works</h2>
-<ol><li>Pick a topic below.</li><li>For each task, choose who does it.</li><li>Add a weight and the hours it takes.</li><li>See where your time goes. Compare with our guess.</li></ol>
-<h2>Four ways to split the work</h2>
-<dl>
-<dt>You do it</dt><dd>Needs a human heart or a human call. Like the hard talk in Ted Lasso.</dd>
-<dt>AI sidekick</dt><dd>AI does the prep, you decide. Like JARVIS handing Tony the options.</dd>
-<dt>Autopilot</dt><dd>A workflow runs it, you spot-check. Like a UPI payment: you don't think about it.</dd>
-<dt>New superpower</dt><dd>Stuff you couldn't do before, like a custom learning video made in minutes.</dd></dl>
-<h2>Ground rules</h2>
-<ol><li><b>AI helps, it doesn't replace.</b> WALL-E is a lovely film, not an HR plan.</li><li><b>Someone owns every call.</b> If AI gets it wrong, a person answers for it.</li><li><b>Humans sign off</b> on hiring, pay, ratings and exits.</li><li><b>Be fair and private.</b> No Minority Report vibes. Check for bias, share only what's needed.</li><li><b>Start small.</b> Try one task, see what happens, then grow.</li></ol>
-<h2>Pick a topic</h2>
-<ul class="grid">{% for p in site.data.processes %}<li><a href="{{ '/processes/' | append: p.slug | append: '.html' | relative_url }}"><b>{{ p.title }}</b><span>{{ p.blurb }}</span></a></li>{% endfor %}</ul>
-<p><a href="{{ '/summary.html' | relative_url }}"><b>Big picture</b></a>: see how much AI is helping across all of HR, like your own Spotify Wrapped for work.</p>
+<p class="lead">The employee journey and beyond</p>
+<p>Find the right balance between people and AI. See which HR tasks need a person, which AI can help with, and how much time your team could save.</p>
+<h2>Your journey</h2>
+<p>Four simple steps to see where AI helps and where people matter most.</p>
+<ol class="steps">
+<li><b>Understand</b><span>Learn the goal and how it works.</span></li>
+<li><b>Choose a process</b><span>Pick an HR process to look at.</span></li>
+<li><b>Label tasks</b><span>Label each task, set its weight and add the hours.</span></li>
+<li><b>Read the result</b><span>See where AI is used and how your choices compare with our starting guess.</span></li></ol>
+<h2>What this is for</h2>
+<p>To show where people do their best work, where AI can support them, and where routine work can be taken off their plate.</p>
+<h3>Our principles</h3>
+<ol class="plain">
+<li><b>Support, not replace.</b> AI helps HR people. It does not replace their judgment or care.</li>
+<li><b>One clear owner.</b> A person is responsible for every process and every AI-supported decision.</li>
+<li><b>A person reviews.</b> Big decisions on hiring, pay, performance and exit are never left to AI alone. Check the law first.</li>
+<li><b>Fair, private, honest.</b> Use only the data you need, check for bias, and say clearly where AI is used.</li>
+<li><b>Start small.</b> Hours and labels are starting guesses. Test them and adjust.</li></ol>
+<h3>What comes first</h3>
+<ol class="plain">
+<li><b>People first.</b> Employees want fairness and clear updates. HR and managers bring judgment and trust. This stays with people.</li>
+<li><b>Then AI helps.</b> AI does the prep so a person can decide better.</li>
+<li><b>Last, routine work.</b> A workflow handles repeat tasks and a person checks the result.</li></ol>
+<h3>Every task gets one of four labels</h3>
+<dl><dt class="human">Human-led</dt><dd>A person does it. AI helps at most in the background.</dd>
+<dt class="augment">Augment</dt><dd>AI prepares, a person decides.</dd>
+<dt class="automate">Automate</dt><dd>A workflow does it, a person spot-checks.</dd>
+<dt class="create">Create</dt><dd>New things that AI makes possible.</dd></dl>
+<p class="note">How we work out the workload: each task has a weight (its share of the time) and the hours you enter. We combine the two.</p>
+<h2 id="processes">Choose an HR process</h2>
+<ul class="grid">{% for p in site.data.processes %}<li><a href="{{ '/processes/' | append: p.slug | append: '.html' | relative_url }}"><b>{{ p.title }}</b><em class="badge">Active</em><span>{{ p.blurb }}</span></a></li>{% endfor %}</ul>
+<p><a class="wide" href="{{ '/summary.html' | relative_url }}"><b>HR at a glance</b><span>One view across all processes: the share of time with AI involved.</span></a></p>
+<h2 id="about">About this page</h2>
+<h3>What you get</h3><p>Labels, weights and hours give a working view of each process: the share of tasks and time under each label.</p>
+<h3>Who it is for</h3><p>HR teams, hiring managers and the employees they support. Also any team that wants to look at its work one task at a time before using AI.</p>
+<h3>What it is not</h3><p>The hours and labels are starting guesses to test. AI supports people, and a person stays accountable.</p>

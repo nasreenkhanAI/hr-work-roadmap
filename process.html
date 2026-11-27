@@ -4,7 +4,6 @@ layout: default
 <p><a href="{{ '/' | relative_url }}">&larr; All processes</a></p>
 {% assign p = site.data.processes | where: "slug", page.slug | first %}
 <h1>{{ p.title }}</h1><p class="lead">{{ p.blurb }}</p>
-<blockquote>{{ p.example }}</blockquote>
-<p>Now your turn. Pick who does each task, set how much of the work it is (weight) and the hours per month. It saves in your browser.</p>
+<p>Pick a label for each task, set its weight (share of the time) and add the hours per month. Your choices are saved in this browser.</p>
 <table id="tasks"><thead><tr><th>Task</th><th>Label</th><th>Weight %</th><th>Hours</th></tr></thead><tbody></tbody></table>
-<h2>So, who does the work?</h2><div id="result"></div>
+<h2>Working hypothesis</h2><div id="result"></div>

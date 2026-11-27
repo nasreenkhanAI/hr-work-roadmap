@@ -4,8 +4,8 @@
 <title>{{ page.title | default: site.title }}</title>
 <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}"></head>
 <body><header><a class="brand" href="{{ '/' | relative_url }}">HR Work Map with AI</a>
-<nav><a href="{{ '/' | relative_url }}">Pick a topic</a><a href="{{ '/summary.html' | relative_url }}">Big picture</a></nav></header>
+<nav class="tabs"><a href="{{ '/' | relative_url }}">Home</a><a href="{{ '/#processes' | relative_url }}">Processes</a><a href="{{ '/summary.html' | relative_url }}">HR at a glance</a><a href="{{ '/#about' | relative_url }}">About</a></nav></header>
 <main>{{ content }}</main>
-<footer>These numbers are starting guesses. Change them to match your team. AI helps, people stay in charge.</footer>
+<footer>Hours and labels are starting guesses to test. AI supports people, and a person stays accountable.</footer>
 <script>window.PROCESSES={{ site.data.processes | jsonify }};window.SLUG="{{ page.slug }}";</script>
 <script src="{{ '/assets/app.js' | relative_url }}"></script></body></html>

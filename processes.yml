@@ -1,7 +1,6 @@
 - slug: recruitment
   title: Hiring
-  blurb: Finding the right people and getting them to say yes.
-  example: "Think Ocean's Eleven. Danny Ocean picks the crew himself (you do it), but imagine a sidekick that shortlists the best safecrackers overnight. That's AI in hiring. It sorts the pile. You still decide who joins the heist."
+  blurb: From a hiring need to an accepted offer.
   tasks:
   - {name: Write the job post, label: augment, weight: 10, hours: 6}
   - {name: Find candidates, label: augment, weight: 25, hours: 30}
@@ -10,9 +9,8 @@
   - {name: Interview and judge fit, label: human, weight: 20, hours: 25}
   - {name: Negotiate and close the offer, label: human, weight: 10, hours: 8}
 - slug: onboarding
-  title: Joining the team
-  blurb: From "I accept" to feeling at home by month three.
-  example: "Think The Intern. Robert De Niro doesn't need a chatbot to feel welcome; he needs Anne Hathaway's actual hello. Paperwork can run on autopilot, like a Swiggy order tracker. The welcome stays human."
+  title: Onboarding
+  blurb: From accepted offer to the first year.
   tasks:
   - {name: Collect joining documents, label: automate, weight: 20, hours: 10}
   - {name: Set up laptop and logins, label: automate, weight: 20, hours: 8}
@@ -20,18 +18,16 @@
   - {name: Personal 30-60-90 plan, label: augment, weight: 20, hours: 6}
   - {name: Check in with new joiners, label: human, weight: 20, hours: 10}
 - slug: learning-development
-  title: Learning & growth
-  blurb: Helping people pick up new skills and grow.
-  example: "Think Netflix 'because you watched...'. AI can suggest what someone should learn next, and make the course too. But coaching a nervous manager is a Ted Lasso job, not a robot job."
+  title: Learning & Development
+  blurb: Building skills, careers and leaders.
   tasks:
   - {name: Spot skill gaps, label: augment, weight: 25, hours: 12}
   - {name: Make learning content, label: create, weight: 25, hours: 20}
   - {name: Track who finished what, label: automate, weight: 20, hours: 8}
   - {name: Coach managers and leaders, label: human, weight: 30, hours: 16}
 - slug: performance-management
-  title: Performance & feedback
-  blurb: Goals, feedback and review season, minus the dread.
-  example: "Think The Devil Wears Prada. AI can sum up a year of Andy's work in 5 bullet points. It can't have the real talk with Miranda. Ratings and tough chats stay with people."
+  title: Performance
+  blurb: Goals, feedback and reviews through the year.
   tasks:
   - {name: Set goals and OKRs, label: augment, weight: 20, hours: 10}
   - {name: Gather feedback, label: automate, weight: 20, hours: 12}
@@ -39,45 +35,40 @@
   - {name: Decide final ratings, label: human, weight: 25, hours: 14}
   - {name: Have the hard conversations, label: human, weight: 15, hours: 8}
 - slug: total-rewards
-  title: Pay & perks
-  blurb: Salary, bonuses and benefits.
-  example: "Think Moneyball. Billy Beane used data to see what players were really worth. AI can do the same for salary benchmarking. Payroll runs like UPI, quick and automatic. Deciding what's fair is still yours."
+  title: Pay & Rewards
+  blurb: Salary, rewards and benefits.
   tasks:
   - {name: Check market salaries, label: augment, weight: 25, hours: 10}
   - {name: Prepare payroll inputs, label: automate, weight: 25, hours: 16}
   - {name: Design pay bands and policy, label: human, weight: 25, hours: 10}
   - {name: Explain benefits in plain words, label: create, weight: 25, hours: 6}
 - slug: hr-operations
-  title: Everyday HR
-  blurb: The questions, records and letters that never stop.
-  example: "Think Severance, but nicer. Nobody should spend their days on 'where is my payslip?'. A bot handles it. Sensitive cases need a real person with a real heart."
+  title: HR Operations
+  blurb: Records, questions and cases that keep HR running.
   tasks:
   - {name: Answer everyday questions, label: automate, weight: 25, hours: 20}
   - {name: Keep records updated, label: automate, weight: 25, hours: 14}
   - {name: Create letters and documents, label: automate, weight: 20, hours: 8}
   - {name: Handle sensitive cases, label: human, weight: 30, hours: 12}
 - slug: offboarding
-  title: Saying goodbye
-  blurb: Leaving well, from resignation to the last handover.
-  example: "Think Up in the Air. Ryan Bingham fires people for a living, and the film shows why that can't be outsourced to a form. Forms and settlements can be automated. The exit chat can't."
+  title: Exit
+  blurb: Leaving well, from notice to handover.
   tasks:
   - {name: Process resignation and notice, label: automate, weight: 25, hours: 6}
   - {name: Exit conversation, label: human, weight: 25, hours: 6}
   - {name: Find patterns in why people leave, label: augment, weight: 25, hours: 5}
   - {name: Final settlement, label: automate, weight: 25, hours: 6}
 - slug: hrbp
-  title: Partnering with leaders
-  blurb: Being the people expert in the room with the business.
-  example: "Think Succession. Every founder has a Kendall moment, and a good HR partner is the calm one in the room. AI can build the headcount dashboard. Telling a leader the truth is on you."
+  title: HR Business Partner
+  blurb: Working with the business, across the employee journey.
   tasks:
   - {name: Plan future headcount, label: augment, weight: 25, hours: 12}
   - {name: Build people dashboards, label: automate, weight: 20, hours: 10}
   - {name: Advise leaders and managers, label: human, weight: 35, hours: 20}
   - {name: Draft team structure ideas, label: augment, weight: 20, hours: 8}
 - slug: legal-compliance
-  title: Rules & fairness
-  blurb: Staying legal, safe and fair, including how you use AI.
-  example: "Think Minority Report. The movie arrests people for crimes they haven't committed yet. That's what biased AI looks like. Reminders for deadlines can be automatic. Checking AI for bias is a human job."
+  title: Legal & Compliance
+  blurb: Rules, fair treatment, safety and responsible AI use.
   tasks:
   - {name: Track legal deadlines, label: automate, weight: 25, hours: 8}
   - {name: Draft and update policies, label: augment, weight: 25, hours: 10}
