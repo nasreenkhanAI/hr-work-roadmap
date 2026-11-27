@@ -1,0 +1,19 @@
+---
+layout: default
+title: HR Work Map with AI
+---
+<h1>HR Work Map with AI</h1>
+<p class="lead">Which HR jobs can AI take on (ChatGPT, Claude, Gemini, Copilot), and which should stay human? Let's figure it out, one task at a time. Think Iron Man and JARVIS: Tony still builds the suit.</p>
+<h2>How it works</h2>
+<ol><li>Pick a topic below.</li><li>For each task, choose who does it.</li><li>Add a weight and the hours it takes.</li><li>See where your time goes. Compare with our guess.</li></ol>
+<h2>Four ways to split the work</h2>
+<dl>
+<dt>You do it</dt><dd>Needs a human heart or a human call. Like the hard talk in Ted Lasso.</dd>
+<dt>AI sidekick</dt><dd>AI does the prep, you decide. Like JARVIS handing Tony the options.</dd>
+<dt>Autopilot</dt><dd>A workflow runs it, you spot-check. Like a UPI payment: you don't think about it.</dd>
+<dt>New superpower</dt><dd>Stuff you couldn't do before, like a custom learning video made in minutes.</dd></dl>
+<h2>Ground rules</h2>
+<ol><li><b>AI helps, it doesn't replace.</b> WALL-E is a lovely film, not an HR plan.</li><li><b>Someone owns every call.</b> If AI gets it wrong, a person answers for it.</li><li><b>Humans sign off</b> on hiring, pay, ratings and exits.</li><li><b>Be fair and private.</b> No Minority Report vibes. Check for bias, share only what's needed.</li><li><b>Start small.</b> Try one task, see what happens, then grow.</li></ol>
+<h2>Pick a topic</h2>
+<ul class="grid">{% for p in site.data.processes %}<li><a href="{{ '/processes/' | append: p.slug | append: '.html' | relative_url }}"><b>{{ p.title }}</b><span>{{ p.blurb }}</span></a></li>{% endfor %}</ul>
+<p><a href="{{ '/summary.html' | relative_url }}"><b>Big picture</b></a>: see how much AI is helping across all of HR, like your own Spotify Wrapped for work.</p>
